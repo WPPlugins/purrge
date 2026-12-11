@@ -2,9 +2,9 @@
 Contributors: eldhose
 Tags: database, cleanup, transients, revisions, optimize
 Requires at least: 5.8
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -47,9 +47,21 @@ Yes. Purrge relies on safe WordPress query practices and cleans associated child
 No. Revisions are simply past edit histories. Purrge retains the latest revisions (customizable in settings, default: 3) so you can still revert recent changes, while shedding older versions.
 
 = Can I automate cleanups? =
-Yes. In the Purrge Settings sidebar, you can set the Automated Background Sweep to run Daily, Weekly, or Monthly.
+Yes. In the Purrge Settings tab, you can set the Automated Background Sweep to run Daily, Weekly, or Monthly.
+
+== Screenshots ==
+
+1. Clutter Purrger Dashboard with real-time database metrics, clutter breakdown, and one-click Deep Purrge All.
+2. Interactive Database Tables Inspector with row counts, data/index sizes, plugin origin badges, and Protected Core safeguards.
+3. Granular Manage Revisions tab with post filtering, quick-select rules, and individual revision selection.
+4. Configuration & Automation settings for revision retention, optional WP-Cron background sweeps, and admin bar shortcut.
 
 == Changelog ==
+
+= 1.0.1 =
+* Changed default Automated Background Sweep schedule to Disabled (Manual Only) so background cleanups are strictly opt-in on fresh installs.
+* Updated the admin dashboard header logo to match the new Purrge icon.
+* Updated the Automated Sweep stat card to refresh live immediately when saving settings.
 
 = 1.0.0 =
 * Initial release of Purrge.

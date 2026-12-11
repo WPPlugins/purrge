@@ -436,16 +436,40 @@ class Purrge_Admin {
             <header class="purrge-header">
                 <div class="purrge-brand">
                     <div class="purrge-logo-container">
-                        <svg class="purrge-logo-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="48" height="48" rx="12" fill="#4F46E5"/>
-                            <path d="M16 16C16 13.7909 17.7909 12 20 12H28C30.2091 12 32 13.7909 32 16V22C32 26.4183 28.4183 30 24 30C19.5817 30 16 26.4183 16 22V16Z" fill="#EEF2FF"/>
-                            <path d="M14 12L20 18V12H14Z" fill="#C7D2FE"/>
-                            <path d="M34 12L28 18V12H34Z" fill="#C7D2FE"/>
-                            <circle cx="21" cy="20" r="2" fill="#312E81"/>
-                            <circle cx="27" cy="20" r="2" fill="#312E81"/>
-                            <path d="M23 23L24 24.5L25 23" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
-                            <path d="M17 22H12M17 24H13M31 22H36M31 24H35" stroke="#818CF8" stroke-width="1.5" stroke-linecap="round"/>
-                            <path d="M24 34C28 34 32 35 34 37C34 38 33 39 31 39H17C15 39 14 38 14 37C16 35 20 34 24 34Z" fill="#C7D2FE"/>
+                        <svg class="purrge-logo-svg" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="purrgeLogoBg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0%" stop-color="#4F46E5"/>
+                                    <stop offset="100%" stop-color="#312E81"/>
+                                </linearGradient>
+                                <clipPath id="purrgeRightHalf">
+                                    <rect x="32" y="0" width="32" height="64"/>
+                                </clipPath>
+                            </defs>
+                            <rect width="64" height="64" fill="url(#purrgeLogoBg)"/>
+                            <!-- Base white/lavender cat head + stacked database rings -->
+                            <g fill="#EEF2FF">
+                                <path d="M20.5 14L27.2 20.2Q32 19 36.8 20.2L43.5 14V29.5Q32 39 20.5 29.5V14Z"/>
+                                <path d="M20.5 32Q32 41.5 43.5 32V37Q32 46.5 20.5 37V32Z"/>
+                                <path d="M20.5 39.2Q32 48.7 43.5 39.2V44.2Q32 53.7 20.5 44.2V39.2Z"/>
+                            </g>
+                            <!-- Two-tone vertical shading on right half -->
+                            <g fill="#C7D2FE" clip-path="url(#purrgeRightHalf)">
+                                <path d="M20.5 14L27.2 20.2Q32 19 36.8 20.2L43.5 14V29.5Q32 39 20.5 29.5V14Z"/>
+                                <path d="M20.5 32Q32 41.5 43.5 32V37Q32 46.5 20.5 37V32Z"/>
+                                <path d="M20.5 39.2Q32 48.7 43.5 39.2V44.2Q32 53.7 20.5 44.2V39.2Z"/>
+                            </g>
+                            <!-- Inner ears -->
+                            <path d="M22.2 17.5L26 21L22.2 23.2V17.5Z" fill="#C7D2FE"/>
+                            <path d="M41.8 17.5L38 21L41.8 23.2V17.5Z" fill="#A5B4FC"/>
+                            <!-- Happy purring eyes -->
+                            <path d="M25.4 26.8C26 24.6 29 24.6 29.6 26.8" stroke="#312E81" stroke-width="1.85" stroke-linecap="round"/>
+                            <path d="M34.4 26.8C35 24.6 38 24.6 38.6 26.8" stroke="#312E81" stroke-width="1.85" stroke-linecap="round"/>
+                            <!-- Nose -->
+                            <path d="M30.5 29.3Q32 28.9 33.5 29.3Q32.5 31.3 32 31.3Q31.5 31.3 30.5 29.3Z" fill="#A5B4FC"/>
+                            <!-- Whiskers -->
+                            <path d="M21.8 28.6L16.5 27.6M21.4 30.4L16.1 30.4M22 32.2L16.8 33.2" stroke="#C7D2FE" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M42.2 28.6L47.5 27.6M42.6 30.4L47.9 30.4M42 32.2L47.2 33.2" stroke="#A5B4FC" stroke-width="1.4" stroke-linecap="round"/>
                         </svg>
                     </div>
                     <div>
@@ -564,7 +588,7 @@ class Purrge_Admin {
                     </div>
                     <div>
                         <span class="purrge-metric-label"><?php esc_html_e('Automated Sweep', 'purrge'); ?></span>
-                        <h3 class="purrge-metric-value" style="font-size: 1.25rem;">
+                        <h3 class="purrge-metric-value" id="purrge-stat-auto-schedule" style="font-size: 1.25rem;">
                             <?php echo esc_html(ucfirst($settings['auto_schedule'])); ?>
                         </h3>
                         <span class="purrge-metric-sub">

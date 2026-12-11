@@ -50,7 +50,7 @@ class Purrge_Scheduler {
     public static function get_settings() {
         $defaults = array(
             'keep_revisions'    => 3,
-            'auto_schedule'     => 'weekly', // 'disabled', 'daily', 'weekly', 'monthly'
+            'auto_schedule'     => 'disabled', // 'disabled', 'daily', 'weekly', 'monthly'
             'auto_targets'      => array('expired_transients', 'auto_drafts', 'spam_comments', 'orphaned_postmeta', 'table_overhead'),
             'admin_bar_node'    => true,
             'last_sweep_time'   => 0,

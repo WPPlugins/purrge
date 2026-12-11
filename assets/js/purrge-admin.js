@@ -841,6 +841,10 @@
                     $submitBtn.prop('disabled', false).text(originalText);
                     if (response.success && response.data) {
                         self.showToast(response.data.message);
+                        if (response.data.settings && response.data.settings.auto_schedule) {
+                            var sched = response.data.settings.auto_schedule;
+                            $('#purrge-stat-auto-schedule').text(sched.charAt(0).toUpperCase() + sched.slice(1));
+                        }
                     } else {
                         self.showToast(purrgeData.i18n.errorOccurred, true);
                     }
