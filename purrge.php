@@ -3,7 +3,7 @@
  * Plugin Name:       Purrge
  * Plugin URI:        https://wordpress.org/plugins/purrge/
  * Description:       A fast, lightweight database maintenance & cleanup utility. Purges expired transients, orphaned metadata, old revisions, and spam to make your database purr.
- * Version:           1.0.1
+ * Version:           1.0.2
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            PawLogic
@@ -17,7 +17,7 @@
 
 defined('ABSPATH') || exit;
 
-define('PURRGE_VERSION', '1.0.1');
+define('PURRGE_VERSION', '1.0.2');
 define('PURRGE_FILE', __FILE__);
 define('PURRGE_DIR', plugin_dir_path(__FILE__));
 define('PURRGE_URL', plugin_dir_url(__FILE__));

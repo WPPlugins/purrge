@@ -4,7 +4,7 @@ Tags: database, cleanup, transients, revisions, optimize
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -57,6 +57,9 @@ Yes. In the Purrge Settings tab, you can set the Automated Background Sweep to r
 4. Configuration & Automation settings for revision retention, optional WP-Cron background sweeps, and admin bar shortcut.
 
 == Changelog ==
+
+= 1.0.2 =
+* Fixed button icon CSS inheritance so icons inside toolbar and danger action buttons (such as "Delete Selected Revisions" and "Refresh Tables") display with proper contrast.
 
 = 1.0.1 =
 * Changed default Automated Background Sweep schedule to Disabled (Manual Only) so background cleanups are strictly opt-in on fresh installs.
